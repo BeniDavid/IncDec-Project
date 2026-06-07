@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import ReactDOM from 'react-dom/client';
-import './style.css';
+import './index.css';
 
 function Counter() {
   const [count, setCount] = useState(0);
